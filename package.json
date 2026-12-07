@@ -1,0 +1,27 @@
+{
+  "name": "kariemo-video-downloader",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "prebuild": "expo prebuild",
+    "build:apk": "eas build --platform android --profile preview"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "~54.0.0",
+    "expo-file-system": "~19.0.0",
+    "expo-sharing": "~14.0.0",
+    "expo-status-bar": "~3.0.0",
+    "expo-clipboard": "~8.0.0",
+    "expo-share-intent": "^3.1.0",
+    "react": "19.1.0",
+    "react-native": "0.81.4"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "typescript": "~5.9.2"
+  }
+}

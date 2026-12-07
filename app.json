@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Kariemo Video Downloader",
+    "slug": "kariemo-video-downloader",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "scheme": "kariemovideo",
+    "android": {
+      "package": "com.kariemo.videodownloader",
+      "versionCode": 1,
+      "permissions": [
+        "INTERNET",
+        "READ_MEDIA_VIDEO"
+      ],
+      "intentFilters": [
+        {
+          "action": "SEND",
+          "category": ["DEFAULT"],
+          "data": [{ "mimeType": "text/plain" }]
+        },
+        {
+          "action": "VIEW",
+          "category": ["DEFAULT", "BROWSABLE"],
+          "data": [{ "scheme": "https" }]
+        }
+      ]
+    },
+    "plugins": [
+      [
+        "expo-share-intent",
+        {
+          "androidAppId": "com.kariemo.videodownloader",
+          "iosAppId": "com.kariemo.videodownloader"
+        }
+      ]
+    ]
+  }
+}
